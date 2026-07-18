@@ -1,0 +1,67 @@
+{
+  "characters": [
+    { "id": "char_alok", "name": "DJ Alok", "image_path": "images/characters/char_alok.png", "rarity": "Legendary" },
+    { "id": "char_chrono", "name": "Chrono", "image_path": "images/characters/char_chrono.png", "rarity": "Legendary" },
+    { "id": "char_kelly", "name": "Kelly", "image_path": "images/characters/char_kelly.png", "rarity": "Rare" },
+    { "id": "char_hayato", "name": "Hayato", "image_path": "images/characters/char_hayato.png", "rarity": "Rare" },
+    { "id": "char_wukong", "name": "Wukong", "image_path": "images/characters/char_wukong.png", "rarity": "Legendary" },
+    { "id": "char_clu", "name": "Clu", "image_path": "images/characters/char_clu.png", "rarity": "Rare" },
+    { "id": "char_dimitri", "name": "Dimitri", "image_path": "images/characters/char_dimitri.png", "rarity": "Legendary" },
+    { "id": "char_skyler", "name": "Skyler", "image_path": "images/characters/char_skyler.png", "rarity": "Legendary" },
+    { "id": "char_maxim", "name": "Maxim", "image_path": "images/characters/char_maxim.png", "rarity": "Common" }
+  ],
+  "emotes": [
+    { "id": "emote_dance_01", "name": "Booyah Dance", "image_path": "images/emotes/emote_dance_01.png", "animation_path": "animations/emote_dance_01.gif" },
+    { "id": "emote_dance_02", "name": "Top DJ", "image_path": "images/emotes/emote_dance_02.png", "animation_path": "animations/emote_dance_02.gif" },
+    { "id": "emote_emotion_01", "name": "Flowers of Love", "image_path": "images/emotes/emote_emotion_01.png", "animation_path": "animations/emote_emotion_01.gif" },
+    { "id": "emote_emotion_02", "name": "Tea Time", "image_path": "images/emotes/emote_emotion_02.png", "animation_path": "animations/emote_emotion_02.gif" },
+    { "id": "emote_gesture_01", "name": "Hello!", "image_path": "images/emotes/emote_gesture_01.png", "animation_path": "animations/emote_gesture_01.gif" },
+    { "id": "emote_gesture_02", "name": "Provoke", "image_path": "images/emotes/emote_gesture_02.png", "animation_path": "animations/emote_gesture_02.gif" },
+    { "id": "emote_dance_03", "name": "Saggy Dog", "image_path": "images/emotes/emote_dance_03.png", "animation_path": "animations/emote_dance_03.gif" },
+    { "id": "emote_emotion_03", "name": "Eat My Dust", "image_path": "images/emotes/emote_emotion_03.png", "animation_path": "animations/emote_emotion_03.gif" },
+    { "id": "emote_gesture_03", "name": "Applaud", "image_path": "images/emotes/emote_gesture_03.png", "animation_path": "animations/emote_gesture_03.gif" }
+  ],
+  "pets": [
+    { "id": "pet_robo", "name": "Robo", "image_path": "images/pets/pet_robo.png" },
+    { "id": "pet_shiba", "name": "Shiba", "image_path": "images/pets/pet_shiba.png" },
+    { "id": "pet_falco", "name": "Falco", "image_path": "images/pets/pet_falco.png" },
+    { "id": "pet_mr_waggor", "name": "Mr. Waggor", "image_path": "images/pets/pet_mr_waggor.png" },
+    { "id": "pet_dreki", "name": "Dreki", "image_path": "images/pets/pet_dreki.png" },
+    { "id": "pet_kitty", "name": "Kitty", "image_path": "images/pets/pet_kitty.png" }
+  ],
+  "bundles": [
+    { "id": "bundle_elite_fighter", "name": "Elite Fighter", "image_path": "images/bundles/bundle_elite_fighter.png" },
+    { "id": "bundle_shadow_assassin", "name": "Shadow Assassin", "image_path": "images/bundles/bundle_shadow_assassin.png" },
+    { "id": "bundle_neon_rider", "name": "Neon Rider", "image_path": "images/bundles/bundle_neon_rider.png" },
+    { "id": "bundle_arctic_warrior", "name": "Arctic Warrior", "image_path": "images/bundles/bundle_arctic_warrior.png" },
+    { "id": "bundle_dragon_lord", "name": "Dragon Lord", "image_path": "images/bundles/bundle_dragon_lord.png" },
+    { "id": "bundle_street_hustler", "name": "Street Hustler", "image_path": "images/bundles/bundle_street_hustler.png" }
+  ],
+  "vehicles": [
+    { "id": "veh_sports_car", "name": "Sports Car Golden", "image_path": "images/vehicles/veh_sports_car.png" },
+    { "id": "veh_jeep", "name": "Military Jeep", "image_path": "images/vehicles/veh_jeep.png" },
+    { "id": "veh_buggy", "name": "Desert Buggy", "image_path": "images/vehicles/veh_buggy.png" },
+    { "id": "veh_motorcycle", "name": "Neon Motorcycle", "image_path": "images/vehicles/veh_motorcycle.png" },
+    { "id": "veh_amphibious", "name": "Amphibious Quad", "image_path": "images/vehicles/veh_amphibious.png" },
+    { "id": "veh_pickup", "name": "Heavy Pickup", "image_path": "images/vehicles/veh_pickup.png" }
+  ],
+  "weapons": [
+    { "id": "wpn_m4a1", "name": "M4A1 Griffon", "image_path": "images/weapons/wpn_m4a1.png", "type": "Assault Rifle" },
+    { "id": "wpn_scar", "name": "SCAR Megalodon", "image_path": "images/weapons/wpn_scar.png", "type": "Assault Rifle" },
+    { "id": "wpn_ak47", "name": "AK47 Blue Flame", "image_path": "images/weapons/wpn_ak47.png", "type": "Assault Rifle" },
+    { "id": "wpn_awm", "name": "AWM Duke Swallow", "image_path": "images/weapons/wpn_awm.png", "type": "Sniper" },
+    { "id": "wpn_m1887", "name": "M1887 Rapper Underworld", "image_path": "images/weapons/wpn_m1887.png", "type": "Shotgun" },
+    { "id": "wpn_mp40", "name": "MP40 Predatory Cobra", "image_path": "images/weapons/wpn_mp40.png", "type": "SMG" },
+    { "id": "wpn_ump45", "name": "UMP45 Wilderness Hunter", "image_path": "images/weapons/wpn_ump45.png", "type": "SMG" },
+    { "id": "wpn_kar98k", "name": "Kar98k Executioner", "image_path": "images/weapons/wpn_kar98k.png", "type": "Sniper" },
+    { "id": "wpn_groza", "name": "Groza Operano", "image_path": "images/weapons/wpn_groza.png", "type": "Assault Rifle" }
+  ],
+  "parachutes": [
+    { "id": "para_golden_eagle", "name": "Golden Eagle Parachute", "image_path": "images/parachutes/para_golden_eagle.png" },
+    { "id": "para_sakura_blossom", "name": "Sakura Blossom Parachute", "image_path": "images/parachutes/para_sakura_blossom.png" },
+    { "id": "para_stealth_falcon", "name": "Stealth Falcon Parachute", "image_path": "images/parachutes/para_stealth_falcon.png" },
+    { "id": "para_neon_glitch", "name": "Neon Glitch Parachute", "image_path": "images/parachutes/para_neon_glitch.png" },
+    { "id": "para_desert_storm", "name": "Desert Storm Parachute", "image_path": "images/parachutes/para_desert_storm.png" },
+    { "id": "para_dragon_inferno", "name": "Dragon Inferno Parachute", "image_path": "images/parachutes/para_dragon_inferno.png" }
+  ]
+}
