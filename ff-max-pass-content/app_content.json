@@ -63,5 +63,71 @@
     { "id": "para_neon_glitch", "name": "Neon Glitch Parachute", "image_path": "images/parachutes/para_neon_glitch.png" },
     { "id": "para_desert_storm", "name": "Desert Storm Parachute", "image_path": "images/parachutes/para_desert_storm.png" },
     { "id": "para_dragon_inferno", "name": "Dragon Inferno Parachute", "image_path": "images/parachutes/para_dragon_inferno.png" }
+  ],
+  "tips": [
+    {
+      "id": "tip_landing_spots",
+      "title": "Best Landing Spots for High Loot",
+      "category": "Map Strategy",
+      "image_path": "images/tips/tip_landing_spots.png",
+      "summary": "Master the highest-value drop zones in Bermuda and Kalahari without getting eliminated in the early game.",
+      "content": "### 1. Bermuda: The Clock Tower & Mill\nLanding at Clock Tower gives you immediate high-ground advantage and access to top-tier armor. If you prefer a slightly safer rotation, drop at the edges of Mill where loot boxes spawn densely.\n\n### 2. Kalahari: Command Post\nCommand Post offers incredible verticality. Secure the second-floor rooftops immediately upon landing to control the area and pick off rotating squads.\n\n* **Pro Tip:** Always angle your parachute 45 degrees downward during the final descent to hit the ground 2 seconds faster than your opponents."
+    },
+    {
+      "id": "tip_sensitivity",
+      "title": "Pro Headshot Sensitivity Settings",
+      "category": "Controls & Aim",
+      "image_path": "images/tips/tip_sensitivity.png",
+      "summary": "Optimize your iOS drag-shoot sensitivity to lock onto enemy head hitboxes effortlessly.",
+      "content": "### Recommended iOS Touch Settings:\n* **General:** 95 - 100\n* **Red Dot:** 90 - 95\n* **2x Scope:** 85 - 90\n* **4x Scope:** 75 - 80\n* **Sniper Scope:** 50 - 60\n\n### The 'J-Drag' Technique\nWhen firing with ARs or SMGs, do not simply pull your fire button straight up. Drag the fire button in a slight 'J' arc toward the target's head. This forces the aim-assist to break center-mass lock and snap directly to the head hitbox."
+    },
+    {
+      "id": "tip_gloo_wall",
+      "title": "Managing Gloo Wall Timing & Endgame Circles",
+      "category": "Defense",
+      "image_path": "images/tips/tip_gloo_wall.png",
+      "summary": "Learn how to execute the 360-degree fast Gloo deployment and survive the final shrinking zones.",
+      "content": "### The Crouch-Wall Deploy\nTo deploy Gloo Walls faster on touch screens, bind your crouch button next to your Gloo Wall icon. Tapping **Crouch -> Gloo Wall -> Fire Button** deploys the barrier closer to your character models, protecting your toes from low-angle sniper shots.\n\n### Endgame Circle Rotations\nNever push the center of the final circle early. Play the edge of the blue zone and use your Gloo Walls as stepping stones to force enemy squads into open crossfire."
+    },
+    {
+      "id": "tip_character_skills",
+      "title": "Top Character Skill Combinations",
+      "category": "Loadouts",
+      "image_path": "images/tips/tip_character_skills.png",
+      "summary": "Discover the most lethal active and passive character skill synergies for aggressive rushers and snipers.",
+      "content": "### The 'Aggressive Rusher' Build:\n* **Active:** Alok (Drop the Beat for movement speed + HP recovery)\n* **Passive 1:** Kelly (Dash for sprint speed)\n* **Passive 2:** Hayato (Bushido for increased armor penetration when HP is low)\n* **Passive 3:** Jota (Sustained Raids to recover HP instantly upon knocking an enemy)\n\n### Why This Works:\nThis combo turns you into a self-healing juggernaut during close-quarters shotgun and SMG duels."
+    },
+    {
+      "id": "tip_diamond_management",
+      "title": "Diamond Management & Daily Reward Value",
+      "category": "Economy",
+      "image_path": "images/tips/tip_diamond_management.png",
+      "summary": "How to stretch your in-game currency and get maximum value from level-up passes and events.",
+      "content": "### Avoid Standard Store Purchases\nNever spend your diamonds on standard direct-purchase store items! The return on investment is terrible compared to limited-time events.\n\n### Where to Spend Instead:\n1. **Level-Up Passes:** These offer up to 400% more diamond value per dollar compared to standard top-ups.\n2. **Mystery Shops:** Wait for the end-of-month Mystery Shop events where premium bundles drop up to 90% off.\n3. **Elite/Booyah Pass:** Always unlock the seasonal pass first—it guarantees exclusive skins, emotes, and character fragments that never return to the general store."
+    },
+    {
+      "id": "tip_recoil_control",
+      "title": "Recoil Control for AR & SMG Weapons",
+      "category": "Weapons",
+      "image_path": "images/tips/tip_recoil_control.png",
+      "summary": "Master burst-firing and crouch-shooting to eliminate horizontal bullet spray at medium and long range.",
+      "content": "### The 3-Round Burst Technique\nAutomatic rifles like the AK47 and SCAR suffer from massive horizontal bullet spread after the 4th consecutive shot. To counter this, hold the fire button for exactly **3 bullets**, release for a split second to let the crosshair reset, and fire again.\n\n### Crouch-Shooting Accuracy Boost\nWhenever you engage an enemy past 50 meters, instantly crouch before scoping in. Crouching reduces weapon recoil spread by nearly 30% in the game engine!"
+    },
+    {
+      "id": "tip_first_five",
+      "title": "Surviving the First 5 Minutes",
+      "category": "Survival",
+      "image_path": "images/tips/tip_first_five.png",
+      "summary": "Defensive rotation strategies to guarantee you reach the top 10 consistently in ranked matches.",
+      "content": "### The Golden Rule: Loot Before You Shoot\nIf you land contested, do not engage an enemy with just a pistol or melee weapon unless trapped. Secure a Level 2 vest and a helmet before taking any offensive fights.\n\n### Defensive Audio Tracking\nAlways play with stereo headphones. On iOS, the game engine renders enemy footsteps with precise left/right audio panning. If you hear footsteps approaching a building, freeze and hold the top of the stairwell—let the enemy push into your pre-aimed crosshairs."
+    },
+    {
+      "id": "tip_vehicle_usage",
+      "title": "Vehicle Strategy: When to Drive vs. Foot Rotations",
+      "category": "Tactical",
+      "image_path": "images/tips/tip_vehicle_usage.png",
+      "summary": "Learn which vehicles provide the best bullet cover and when driving becomes a death trap.",
+      "content": "### Best Vehicles for Ranked Play:\n1. **Sports Car (Blue/Gold):** Fastest straight-line speed; nearly impossible for enemies to land consistent headshots while moving.\n2. **Military Jeep:** Incredible durability; acts as a massive permanent piece of bulletproof cover when blown up in open fields.\n\n### When to Abandon Vehicles:\nThe moment the zone shrinks to **Circle 4**, ditch all vehicles! The noise alerts every remaining squad to your exact coordinates, and concentrated gunfire from multiple squads will blow up a vehicle in under 3 seconds."
+    }
   ]
 }
